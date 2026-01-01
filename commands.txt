@@ -1,0 +1,18 @@
+python -m venv venv
+
+git init # initalize the git
+
+pip install dvc 
+
+dvc init # initalize the dvc
+
+
+git status
+
+git commit - m "message"
+
+
+dvc add data/file_name.txt
+
+git add data/data_file.text
+git add data/.gitignore
